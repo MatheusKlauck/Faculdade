@@ -65,7 +65,15 @@ public class Reserva {
 
     public boolean verificarConflito(Reserva outra) {
         return this.mesa.getNumero() == outra.mesa.getNumero() &&
-               this.data.equals(outra.data) &&
-               this.hora.equals(outra.hora);
+                this.data.equals(outra.data) &&
+                this.hora.equals(outra.hora);
+    }
+
+    public void exibirResumo() {
+        System.out.println("Reserva ID: " + id +
+                ", Cliente: " + cliente.getNome() +
+                ", Mesa: " + mesa.getNumero() +
+                ", Data: " + data +
+                ", Hora: " + hora);
     }
 }
